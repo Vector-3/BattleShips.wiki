@@ -1,1 +1,1 @@
-Some side
+[1. Team Details](https://github.com/Vector-3/BattleShips/wiki#team-details)
