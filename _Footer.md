@@ -1,3 +1,3 @@
 ***
-By Liam Harrison & Shaun Gittens
+By Group 3, Team 3 - Liam Harrison & Shaun Gittens
 ***
