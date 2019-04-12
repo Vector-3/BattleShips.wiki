@@ -1,1 +1,0 @@
-1. Mouse location bugged during battleship setup phase. This causes a) ships trying to be placed in the wrong location to the click and b) inability to click play after moving ships, seemingly needing the game to be restarted entirely.
